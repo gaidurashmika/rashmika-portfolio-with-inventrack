@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple personal expense tracker to manage income and expenses.">
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">₹</span><span>MoneyMate</span></div>
+      <p class="nav-label">MENU</p>
+      <a class="nav-item active" href="#overview">▦ <span>Overview</span></a>
+      <a class="nav-item" href="#transactions">↕ <span>Transactions</span></a>
+      <a class="nav-item" href="#breakdown">◔ <span>Categories</span></a>
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <span class="tip-icon">✦</span>
+          <strong>Small steps add up.</strong>
+          <p>Track your spending regularly and build better money habits.</p>
+        </div>
+        <p class="copyright">PERSONAL FINANCE • 2026</p>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">YOUR MONEY, MADE CLEAR</p>
+          <h1>Overview</h1>
+          <p class="subheading">Welcome back! Here's your financial snapshot.</p>
+        </div>
+        <div class="top-actions">
+          <span class="today" id="todayLabel"></span>
+          <button class="primary-btn" id="addTopBtn">＋ Add transaction</button>
+        </div>
+      </header>
+
+      <section class="summary-grid" id="overview">
+        <article class="summary-card balance-card">
+          <div class="card-top"><span>Total balance</span><span class="card-symbol">◈</span></div>
+          <h2 id="balanceValue">LKR 0.00</h2>
+          <p class="card-note">Income minus expenses</p>
+        </article>
+        <article class="summary-card">
+          <div class="card-top"><span>Total income</span><span class="card-symbol income-symbol">↗</span></div>
+          <h2 id="incomeValue">LKR 0.00</h2>
+          <p class="card-note">All recorded income</p>
+        </article>
+        <article class="summary-card">
+          <div class="card-top"><span>Total expenses</span><span class="card-symbol expense-symbol">↘</span></div>
+          <h2 id="expenseValue">LKR 0.00</h2>
+          <p class="card-note">All recorded expenses</p>
+        </article>
+        <article class="summary-card">
+          <div class="card-top"><span>This month spent</span><span class="card-symbol month-symbol">▣</span></div>
+          <h2 id="monthValue">LKR 0.00</h2>
+          <p class="card-note" id="monthNote">Current month</p>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel chart-panel">
+          <div class="panel-heading">
+            <div><h3>Spending breakdown</h3><p>Where your money goes</p></div>
+            <span class="small-pill">All time</span>
+          </div>
+          <div class="breakdown-layout" id="breakdown">
+            <div class="donut-wrap"><div class="donut" id="donut"><div class="donut-center"><strong id="donutTotal">0</strong><span>Expenses</span></div></div></div>
+            <div class="legend" id="categoryLegend"><p class="empty-small">Add expenses to see your categories.</p></div>
+          </div>
+        </article>
+
+        <article class="panel quick-panel">
+          <div class="panel-heading"><div><h3>Quick add</h3><p>Record money in or out</p></div></div>
+          <form id="transactionForm" class="transaction-form">
+            <div class="type-switch">
+              <label><input type="radio" name="type" value="expense" checked><span>− Expense</span></label>
+              <label><input type="radio" name="type" value="income"><span>＋ Income</span></label>
+            </div>
+            <label class="field-label" for="amount">Amount (LKR)</label>
+            <input id="amount" type="number" min="0.01" step="0.01" placeholder="e.g. 1500.00" required>
+            <div class="form-row">
+              <div><label class="field-label" for="category">Category</label><select id="category" required></select></div>
+              <div><label class="field-label" for="date">Date</label><input id="date" type="date" required></div>
+            </div>
+            <label class="field-label" for="description">Description</label>
+            <input id="description" type="text" maxlength="70" placeholder="e.g. Lunch, bus fare..." required>
+            <button class="primary-btn full-btn" type="submit" id="submitBtn">＋ Save transaction</button>
+            <button class="cancel-edit" type="button" id="cancelEditBtn" hidden>Cancel editing</button>
+            <p class="form-message" id="formMessage" role="status"></p>
+          </form>
+        </article>
+      </section>
+
+      <section class="panel transactions-panel" id="transactions">
+        <div class="panel-heading transaction-heading">
+          <div><h3>Recent transactions</h3><p>Your income and expense history</p></div>
+          <button class="outline-btn" id="exportBtn">↓ Export CSV</button>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="search" placeholder="Search description...">
+          <select id="typeFilter"><option value="all">All types</option><option value="income">Income</option><option value="expense">Expense</option></select>
+          <select id="categoryFilter"><option value="all">All categories</option></select>
+          <input id="monthFilter" type="month" aria-label="Filter by month">
+          <button class="clear-btn" id="clearFiltersBtn">Clear</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>DESCRIPTION</th><th>CATEGORY</th><th>DATE</th><th>TYPE</th><th class="align-right">AMOUNT</th><th class="align-right">ACTION</th></tr></thead>
+            <tbody id="transactionList"></tbody>
+          </table>
+          <div class="empty-state" id="emptyState"><span>◎</span><strong>No transactions yet</strong><p>Add your first income or expense using the form above.</p></div>
+        </div>
+        <div class="table-footer"><span id="resultCount">0 transactions</span><span>Saved on this device</span></div>
+      </section>
+
+      <footer class="footer">MoneyMate · Personal Expense Tracker <span>Your data stays in this browser.</span></footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

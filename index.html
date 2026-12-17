@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional portfolio of Hewage Gaidu Rashmika, ICT undergraduate at the University of Vavuniya.">
+<title>Hewage Gaidu Rashmika | ICT Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080a0f;--surface:#111620;--surface2:#151d2a;--white:#f5f7fb;--muted:#a4adbd;--red:#ed3445;--blue:#3688ff;--line:rgba(255,255,255,.1);--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--white);line-height:1.7}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,10,15,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{font:700 1.25rem "Space Grotesk";letter-spacing:.5px}.brand b{color:var(--red)}
+.nav{display:flex;gap:27px;list-style:none;color:var(--muted);font-size:.9rem}.nav a:hover{color:white}
+.menu{display:none;background:none;color:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:1.1rem}
+.hero{min-height:680px;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;padding:85px 0}
+.kicker{font-size:.76rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--blue)}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif}
+h1{font-size:clamp(2.8rem,6.5vw,5.7rem);line-height:1.03;letter-spacing:-3px;margin:20px 0}
+h1 span{color:var(--red)}.hero-copy{font-size:1.08rem;color:var(--muted);max-width:650px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:9px;font-weight:700;font-size:.92rem;transition:.2s}
+.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(110deg,var(--red),#b51d48);color:white}.secondary{border:1px solid rgba(54,136,255,.7);color:#d7e7ff;background:rgba(54,136,255,.07)}
+.hero-card{position:relative;padding:34px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,rgba(54,136,255,.16),rgba(237,52,69,.11)),var(--surface);box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden}
+.hero-card:after{content:"";position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.09);border-radius:50%;right:-80px;top:-80px}
+.profile-photo{width:190px;height:230px;object-fit:cover;object-position:center 25%;display:block;margin:0 auto 23px;border-radius:18px;border:5px solid rgba(255,255,255,.10);box-shadow:0 18px 45px rgba(0,0,0,.32)}
+.hero-card{text-align:center}.hero-card h2{font-size:1.35rem}.hero-card p{color:var(--muted);font-size:.9rem}
+.quickfacts{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}.pill{font-size:.76rem;padding:6px 11px;border-radius:30px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#dbe3f0}
+section{padding:88px 0}.section-head{margin-bottom:34px}.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:9px 0}.section-head h2 span{color:var(--red)}
+.intro{max-width:700px;color:var(--muted)}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{padding:27px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,var(--surface2),var(--surface))}
+.card .symbol{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:rgba(237,52,69,.12);color:#ff7580;font-size:1.2rem;margin-bottom:18px}
+.card h3{font-size:1.2rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.95rem}
+.education{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.edu-card{border-top:3px solid var(--blue)}.edu-card:nth-child(2){border-top-color:var(--red)}.edu-card:nth-child(3){border-top-color:#8297b5}
+.edu-label{font-size:.72rem;letter-spacing:1.5px;color:var(--blue);font-weight:700;margin-bottom:11px}
+.skill-wrap{display:flex;gap:11px;flex-wrap:wrap;margin-top:18px}.skill{padding:8px 14px;border:1px solid rgba(54,136,255,.35);background:rgba(54,136,255,.08);border-radius:30px;color:#dceaff;font-size:.88rem}
+.project{display:flex;flex-direction:column;min-height:270px}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-bottom:18px}
+.project-no{font:700 2rem "Space Grotesk";color:rgba(237,52,69,.8)}.project-type{font-size:.72rem;color:#b8d4ff;border:1px solid rgba(54,136,255,.35);padding:5px 9px;border-radius:20px}
+.project h3{font-size:1.3rem}.project p{margin:8px 0 18px}.tech{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}.tech span{font-size:.76rem;color:#f2c4c8;background:rgba(237,52,69,.09);padding:5px 9px;border-radius:6px}.project-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.project-link{display:inline-flex;align-items:center;padding:9px 13px;border-radius:8px;background:linear-gradient(110deg,var(--red),#b51d48);color:white;font-size:.82rem;font-weight:700}.project-link:hover{transform:translateY(-2px)}.project-link.secondary-link{background:rgba(54,136,255,.08);border:1px solid rgba(54,136,255,.4);color:#d7e7ff}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.social{border:1px solid var(--line);padding:10px 14px;border-radius:9px;color:#e4eaf4;font-size:.9rem}
+.social:hover{border-color:var(--blue);background:rgba(54,136,255,.08)}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;padding:35px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(110deg,rgba(237,52,69,.14),rgba(54,136,255,.15))}
+.email{font-size:1.05rem;color:#d9e8ff;overflow-wrap:anywhere;margin-top:7px}
+footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:.85rem}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px}.hero-card{max-width:430px;width:100%;margin:auto}.education{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}}
+@media(max-width:700px){.menu{display:block}.nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0d121b;padding:20px 5%;flex-direction:column;border-bottom:1px solid var(--line)}.nav.open{display:flex}.hero{padding:65px 0;min-height:auto}section{padding:65px 0}h1{letter-spacing:-1.5px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+<a class="brand" href="#home">RASHMIKA<b>.</b></a>
+<button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+<ul class="nav" id="nav"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></header>
+<main>
+<section class="wrap hero" id="home">
+<div><div class="kicker">ICT Undergraduate · University of Vavuniya</div>
+<h1>Hewage Gaidu<br><span>Rashmika.</span></h1>
+<p class="hero-copy">An enthusiastic Information and Communication Technology undergraduate with an interest in software development, technology, and practical problem-solving. Focused on learning, building, and growing through real-world projects.</p>
+<div class="actions">
+<a class="btn secondary" href="assets/gaidu-rashmika-cv.pdf" target="_blank" rel="noopener">View My CV</a><a class="btn primary" href="#projects">Explore Projects ↗</a><a class="btn secondary" href="#contact">Get In Touch</a></div>
+<div class="socials">
+<a class="social" href="https://github.com/gaidurashmika" target="_blank" rel="noopener">GitHub ↗</a>
+<a class="social" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗ <small>(add profile URL)</small></a>
+</div></div>
+<aside class="hero-card"><img class="profile-photo" src="assets/profile-photo.webp" alt="Portrait of Hewage Gaidu Rashmika"><h2>Hewage Gaidu Rashmika</h2><p>ICT Undergraduate</p><p>Faculty of Technological Studies</p><p>University of Vavuniya · Sri Lanka</p>
+<div class="quickfacts"><span class="pill">Technology</span><span class="pill">Learning</span><span class="pill">Development</span></div></aside>
+</section>
+
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">A little introduction</div><h2>About <span>Me</span></h2><p class="intro">I am Hewage Gaidu Rashmika, an undergraduate at the University of Vavuniya. I enjoy exploring technology, strengthening my programming knowledge, and applying what I learn to practical projects.</p></div>
+<div class="grid2"><article class="card"><div class="symbol">✦</div><h3>My Background</h3><p>My educational journey includes Defence Services College, diploma studies at ESOST Metro Campus, and my current university studies in Information and Communication Technology.</p></article>
+<article class="card"><div class="symbol">◎</div><h3>My Career Goal</h3><p>I aim to grow as an ICT professional by developing strong technical skills, gaining practical experience, working collaboratively, and creating useful technology solutions.</p></article></div></div></section>
+
+<section id="education"><div class="wrap"><div class="section-head"><div class="kicker">Academic journey</div><h2>Education <span>Background</span></h2><p class="intro">My learning journey and academic experience.</p></div>
+<div class="education">
+<article class="card edu-card"><div class="edu-label">CURRENT STUDIES</div><h3>University of Vavuniya</h3><p>Faculty of Technological Studies<br>Department of Information and Communication Technology (ICT)</p></article>
+<article class="card edu-card"><div class="edu-label">SCHOOL EDUCATION</div><h3>Defence Services College</h3><p>Completed school education at Defence Services College.</p></article>
+<article class="card edu-card"><div class="edu-label">DIPLOMA STUDIES</div><h3>ESOST Metro Campus</h3><p>Completed a diploma programme at ESOST Metro Campus.</p></article>
+</div></div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head"><div class="kicker">Tools and technologies</div><h2>Technical <span>Skills</span></h2><p class="intro">Technologies and skills studied through coursework and practical activities. Keep this list aligned with what you can confidently demonstrate.</p></div>
+<div class="card"><h3>Programming & Web</h3><div class="skill-wrap"><span class="skill">Java</span><span class="skill">C#</span><span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">SQL</span></div>
+<h3 style="margin-top:27px">Professional Skills</h3><div class="skill-wrap"><span class="skill">Problem Solving</span><span class="skill">Teamwork</span><span class="skill">Communication</span><span class="skill">Time Management</span><span class="skill">Continuous Learning</span></div></div></div></section>
+
+<section id="projects"><div class="wrap"><div class="section-head"><div class="kicker">Selected academic work</div><h2>Featured <span>Projects</span></h2><p class="intro">A selection of practical projects developed through learning and university activities.</p></div>
+<div class="grid2">
+<article class="card project"><div class="project-top"><span class="project-no">01</span><span class="project-type">Hardware · Arduino · IoT</span></div><h3>Smart Shopper Grip</h3><p>A smart shopping-bag grip concept designed to make carrying bags more comfortable. The prototype uses pressure sensing and feedback components to indicate grip/load conditions through LEDs, a buzzer, and vibration.</p><div class="tech"><span>Arduino</span><span>FSR Sensor</span><span>LEDs</span><span>Buzzer</span><span>Vibration Motor</span></div></article>
+<article class="card project"><div class="project-top"><span class="project-no">02</span><span class="project-type">Desktop Application · Database</span></div><h3>Electrical Shop Management System</h3><p>A Windows Forms application concept for managing an electrical shop. It includes user registration and login workflows, product details, and database-based information management.</p><div class="tech"><span>C#</span><span>Windows Forms</span><span>SQL Server</span><span>Database</span></div></article>
+<article class="card project"><div class="project-top"><span class="project-no">03</span><span class="project-type">Web Application · Personal Finance</span></div><h3>Personal Expense Tracker</h3><p>A responsive web application for recording daily income and expenses. It provides a financial summary, category-wise spending breakdown, transaction search and filters, edit and delete options, and CSV export. Transaction data is stored locally in the browser.</p><div class="tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Local Storage</span><span>CSV Export</span></div><div class="project-actions"><a class="project-link" href="personal-expense-tracker/index.html" target="_blank" rel="noopener">View Project ↗</a><a class="project-link secondary-link" href="personal-expense-tracker/README.md" target="_blank" rel="noopener">Documentation ↗</a></div></article>
+
+<article class="card project">
+  <div class="project-top"><span class="project-no">04</span><span class="project-type">Desktop Application · Inventory Management</span></div>
+  <h3>InvenTrack – Inventory Management System</h3>
+  <p>A C# Windows Forms and SQL Server desktop application designed to help small businesses manage products, categories, stock levels, billing, and inventory information. Features described in the project documentation include product management, product search, inventory dashboard, low-stock detection, billing calculations, and bar-chart visualisation.</p>
+  <div class="tech"><span>C#</span><span>Windows Forms</span><span>.NET</span><span>SQL Server</span><span>ADO.NET</span><span>Visual Studio</span></div>
+  <div class="project-actions">
+    <a class="project-link" href="https://github.com/gaidurashmika/InvenTrack" target="_blank" rel="noopener">View on GitHub ↗</a>
+    <a class="project-link secondary-link" href="inventrack-project/README.md" target="_blank" rel="noopener">Project Details ↗</a>
+  </div>
+</article>
+
+</div></div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Let's connect</div><h2>Contact <span>Me</span></h2><p class="intro">I welcome opportunities to learn, collaborate, and connect with others in the technology field.</p></div>
+<div class="contact"><div><h3>Hewage Gaidu Rashmika</h3><p class="email">gaidurashmika@gmail.com</p><div class="socials"><a class="social" href="https://github.com/gaidurashmika" target="_blank" rel="noopener">GitHub ↗</a><a class="social" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><a class="btn primary" href="mailto:gaidurashmika@gmail.com">Send an Email ↗</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Hewage Gaidu Rashmika · Personal Portfolio</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>
